@@ -1,0 +1,26 @@
+.navbar-brand img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.navbar-brand b{
+    color: brown;
+
+}
+#c:hover{
+    color: brown;
+}
+.r1{
+    background-color: aqua;
+}
+#rak{
+  background-color: brown;
+
+}
+#rak:hover{
+background-color: forestgreen;
+}
+#nb{
+text-decoration: none;
+color:white
+}
